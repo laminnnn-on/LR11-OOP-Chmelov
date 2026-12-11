@@ -1,0 +1,12 @@
+catalog
+phone
+ticket
+*.exe
+*.out
+*.o
+*.obj
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
